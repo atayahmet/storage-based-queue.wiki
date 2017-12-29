@@ -27,3 +27,14 @@ class SendEmail {
 ```
 
 > **Note:** The worker classes has two events. **before** and **after**
+
+**Register:**
+```javascript
+const user = new User;
+const order = new Order;
+
+Queue.register([
+  { handler: SendEmail, deps: { user, order } }
+]);
+
+```
