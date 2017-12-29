@@ -1,5 +1,3 @@
-## References
-
 All methods will explain in this section with examples.
 
 
