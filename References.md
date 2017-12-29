@@ -11,6 +11,7 @@ Create new task and return it's queue id.
 | args      | string | Worker  parameters.
 | priority      | string | Queue priority value. Default: `0`
 | tag      | string | Task idenitity tag.
+| unique | boolean | Only single task in storage by tagging until done.
 
 
 **Example:**
