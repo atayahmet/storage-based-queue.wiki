@@ -9,7 +9,7 @@ $ npm install storage-based-queue --save
 **import:**
 
 ```javascript
-import * as Queue from 'storage-based-queue';
+import Queue from 'storage-based-queue';
 ```
 
 **import via script tag:**
