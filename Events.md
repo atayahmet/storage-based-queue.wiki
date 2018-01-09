@@ -21,3 +21,9 @@ queue.on('*', function () {
   console.log('wild card');
 });
 ```
+
+```javascript
+queue.on('error', function () {
+  console.log('error event');
+});
+```
