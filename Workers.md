@@ -5,8 +5,9 @@ Below the detailed worker class usage.
 ```javascript
 class SendEmail {
   retry = 2;
+  timeout = 1200;
 
-  handle(args, dep1, dep2) {
+  handle(args, user, order) {
     try {
       return new Promise((resolve, reject) => {
         resolve(true);
@@ -17,11 +18,11 @@ class SendEmail {
   }
   
   before(args) {
-    //
+    // do something in same context
   }
   
   after(args) {
-    //
+    // do something in same context
   }
 }
 ```
