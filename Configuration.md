@@ -5,6 +5,7 @@
 | prefix      | string | Storage key name prefix for jobs. Default: `sq_jobs`
 | timeout      | integer      |   Worker delay time of between two taks. Default: `1000` |
 | limit | integer      | Runnable task limit. Default: `-1 (limitless)` |
+|network | boolean      | Run the queue when the network is reachable. Default: `false` |
 
 **Example:**
 
