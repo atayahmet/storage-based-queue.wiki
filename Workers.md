@@ -8,13 +8,13 @@ class SendEmail {
   timeout = 1200;
 
   handle(args, user, order) {
-    try {
-      return new Promise((resolve, reject) => {
+    return new Promise((resolve, reject) => {
+      if (something) {
         resolve(true);
-      });
-    } catch(e) {
-      reject('rejected')
-    }
+      } else {
+        reject('rejected')
+      }
+    });
   }
   
   before(args) {
