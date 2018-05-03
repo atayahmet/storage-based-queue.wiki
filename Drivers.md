@@ -1,5 +1,3 @@
-## Drivers
-
 Supported driver/plugin system for custom environments.
 
 > **Note:** Just supported storage driver for now.
