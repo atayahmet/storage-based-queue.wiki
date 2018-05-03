@@ -1,4 +1,4 @@
-# Storage Based Queue on Browser
+# Persistent Queue For Browsers
 
 Storage based queue processing mechanism. Today, many backend technology is a simple derivative of the queuing systems used in the browser environment.
 
