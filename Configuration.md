@@ -37,4 +37,3 @@ queue.setDebug(true);
 * indexeddb
 * websql
 * inmemory
-* asyncstorage (need install plugin)
