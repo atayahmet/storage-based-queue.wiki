@@ -7,7 +7,7 @@ $ npm install storage-based-queue --save
 **import:**
 
 ```javascript
-import Queue from 'storage-based-queue';
+import Queue from "storage-based-queue";
 ```
 
 **import via script tag:**
@@ -19,7 +19,7 @@ import Queue from 'storage-based-queue';
 **Create instance:**
 
 ```javascript
-new Queue;
+new Queue();
 ```
 
 **Worker class:**
@@ -33,8 +33,8 @@ class SendEmail {
       return new Promise((resolve, reject) => {
         resolve(true);
       });
-    } catch(e) {
-      reject('rejected')
+    } catch (e) {
+      reject("rejected");
     }
   }
 }
@@ -42,14 +42,10 @@ class SendEmail {
 
 > **Note:** The return value of the worker classes must be promise.
 
-
 **Worker Register:**
 
 ```javascript
-Queue.register([
-  { handler: SendEmail }
-]);
-
+Queue.workers({ SendEmail });
 ```
 
 **Create channel and run queue listener:**
@@ -57,7 +53,7 @@ Queue.register([
 ```javascript
 const queue = new Queue();
 
-const channelA = queue.create('send-email');
+const channelA = queue.create("send-email");
 
 channelA.start();
 ```
@@ -66,8 +62,8 @@ Add a job to **channelA** listener:
 
 ```javascript
 channelA.add({
-  handler: 'SendEmail',
-  args: {email: 'johndoe@example.com', fullname: 'John Doe'}
+  handler: "SendEmail",
+  args: { email: "johndoe@example.com", fullname: "John Doe" },
 });
 ```
 
