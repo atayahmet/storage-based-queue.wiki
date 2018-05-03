@@ -55,7 +55,7 @@ const queue = new Queue();
 
 const channelA = queue.create("send-email");
 
-channelA.start();
+channelA.start().then(result => {})
 ```
 
 Add a job to **channelA** listener:
@@ -64,7 +64,7 @@ Add a job to **channelA** listener:
 channelA.add({
   handler: "SendEmail",
   args: { email: "johndoe@example.com", fullname: "John Doe" },
-});
+}).then(result => {})
 ```
 
 That's it!
