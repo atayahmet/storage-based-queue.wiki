@@ -7,20 +7,20 @@ class SendEmail {
   retry = 2;
   timeout = 1200;
 
-  handle(args, user, order) {
+  handle(args, user, order, price) {
     return new Promise((resolve, reject) => {
       if (something) {
         resolve(true);
       } else {
-        reject('rejected')
+        resolve(false);
       }
     });
   }
-  
+
   before(args) {
     // do something in same context
   }
-  
+
   after(args) {
     // do something in same context
   }
@@ -29,13 +29,18 @@ class SendEmail {
 
 > **Note:** The worker classes has two events. **before** and **after**
 
-**Register:**
+**Worker Register:**
+
 ```javascript
-const user = new User;
-const order = new Order;
+Queue.workers({ SendEmail });
+```
 
-Queue.register([
-  { handler: SendEmail, deps: { user, order } }
-]);
+**Worker Dependencies:**
 
+```javascript
+const user = new User();
+const order = new Order();
+const price = 9;
+
+Queue.deps({ SendEmail: [user, order, price] });
 ```
