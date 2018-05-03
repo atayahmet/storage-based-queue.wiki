@@ -10,7 +10,7 @@ queue
     // do something
   });
 
-// Example before vent
+// Example before event
 queue.on("email-sender:before", function() {
   // do something
 });
@@ -28,7 +28,7 @@ queue.on("[tag]:after", function() {
 });
 ```
 
-Tab specific wildcard events.
+Tag specific wildcard events.
 
 ```javascript
 queue.on("[tag]:*", function() {
