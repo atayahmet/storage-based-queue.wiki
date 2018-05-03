@@ -1,8 +1,5 @@
 All methods will explain in this section with examples.
 
-```javascript
-const channel = new Queue();
-```
 
 ### add()
 
@@ -16,6 +13,10 @@ Create new task and return it's queue id.
 | tag      | string  | Task idenitity tag.                                |
 | unique   | boolean | Only single task in storage by tagging until done. |
 
+**Parameter:** `Object`
+
+**Return:** `Promise<boolean | string>`
+
 **Example:**
 
 ```javascript
@@ -27,7 +28,7 @@ channel.add({
   tag: "email-sender",
   args: { email: "johndoe@example.com", fullname: "John Doe" },
   priority: 2,
-});
+}).then(result => {})
 ```
 
 ### start()
@@ -86,9 +87,7 @@ const channel = qeueu.create("channel-a");
 channel.add({
   handler: "SendEmail",
   args: { email: "johndoe@example.com", fullname: "John Doe" },
-});
-
-channelA.start().then(status => console.log(status));
+}).then(result => {})
 ```
 
 ### isEmpty()
