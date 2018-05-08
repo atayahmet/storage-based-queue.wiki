@@ -6,6 +6,7 @@
 | timeout | integer | Worker delay time of between two taks. Default: `1000` |
 | limit   | integer | Runnable task limit. Default: `-1 (limitless)`         |
 | debug   | boolean | Debug mode Default: `true`                            |
+| storage | string  | Task store type. Default: `inmemory`                            |
 
 **Example:**
 
