@@ -7,7 +7,7 @@
 [![GitHub license](https://img.shields.io/github/license/atayahmet/storage-based-queue.svg)](https://github.com/atayahmet/storage-based-queue/blob/master/LICENSE)
 [![GitHub issues](https://img.shields.io/github/issues/atayahmet/storage-based-queue.svg)](https://github.com/atayahmet/storage-based-queue/issues)
 
-# Persistent Queue For Clients (Browsers, React Native)
+# Persistent Queue For Browsers
 
 ## Introduction
 
