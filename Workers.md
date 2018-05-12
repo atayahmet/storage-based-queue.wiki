@@ -69,3 +69,11 @@ const HelloWorldWorker = { uri: 'hello_world_worker.js', handler: myHandler };
 
 Queue.workers({ HelloWorldWorker });
 ```
+
+**myHandler**
+
+```javascript
+function myHandler(e) {
+  // do something
+}
+```
