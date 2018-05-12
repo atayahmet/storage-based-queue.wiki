@@ -3,7 +3,7 @@ You can use two type workers in this package.
 * Custom worker classes that can use in main context.
 * Web Workers that available global context. 
 
-If you are target optimal performance, we suggest web workers. 
+If you are target optimal performance, we recommendation the web workers.
 
 ## Custom Workers
 
