@@ -52,8 +52,8 @@ Queue.deps({ SendEmail: [user, order, price] });
 
 ## Web Workers
 
+**hello_world_worker.js**
 ```javascript
-// name: hello_world_worker.js
 onmessage = (e) => {
   // do something
   postMessage('Hello World!');
