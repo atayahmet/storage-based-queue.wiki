@@ -75,3 +75,5 @@ const HelloWorldWorker = { uri: 'hello_world_worker.js', handler: myHandler };
 
 Queue.workers({ HelloWorldWorker });
 ```
+
+>**Note:** We will call the handler when worker done.
