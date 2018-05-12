@@ -67,6 +67,8 @@ onmessage = (e) => {
 ```javascript
 function myHandler(e) {
   // do something
+
+  return true;
 }
 
 // worker uri can be nested path in your project.
