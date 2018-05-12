@@ -7,8 +7,6 @@ If you are target optimal performance, we recommendation the web workers.
 
 ## Custom Workers
 
-Below the detailed worker class usage.
-
 ```javascript
 class SendEmail {
   retry = 2;
@@ -51,3 +49,5 @@ const price = 9;
 
 Queue.deps({ SendEmail: [user, order, price] });
 ```
+
+## Web Workers
