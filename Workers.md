@@ -51,3 +51,21 @@ Queue.deps({ SendEmail: [user, order, price] });
 ```
 
 ## Web Workers
+
+```javascript
+// name: hello_world_worker.js
+onmessage = (e) => {
+  // do something
+  postMessage('Hello World!');
+};
+```
+
+**Worker Register:**
+
+```javascript
+// worker uri can be nested path in your project.
+// example: workers/hello_world_worker.js
+const HelloWorldWorker = { uri: 'hello_world_worker.js', handler: myHandler };
+
+Queue.workers({ HelloWorldWorker });
+```
