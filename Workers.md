@@ -52,6 +52,8 @@ Queue.deps({ SendEmail: [user, order, price] });
 
 ## Web Workers
 
+You should create file for each web workers.
+
 **hello_world_worker.js**
 ```javascript
 onmessage = (e) => {
@@ -63,17 +65,13 @@ onmessage = (e) => {
 **Worker Register:**
 
 ```javascript
+function myHandler(e) {
+  // do something
+}
+
 // worker uri can be nested path in your project.
 // example: workers/hello_world_worker.js
 const HelloWorldWorker = { uri: 'hello_world_worker.js', handler: myHandler };
 
 Queue.workers({ HelloWorldWorker });
-```
-
-**myHandler**
-
-```javascript
-function myHandler(e) {
-  // do something
-}
 ```
