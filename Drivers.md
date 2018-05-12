@@ -8,8 +8,8 @@ First, you need to create class which having to below methods. Then implement it
 
 | Name  | Parameter(s)                    | Description                    | Return              |
 | ----- | :------------------------------ | :----------------------------- | :------------------ |
-| get   | name `(string)`                 | Take item from storage by key. | Promise &lt;Array>  |
-| set   | key `(string)`, value `(Array)` | Add item to storage.           | Promise&lt;any>     |
+| get   | name `(string)`                 | Take an item from storage by key. | Promise &lt;Array>  |
+| set   | key `(string)`, value `(Array)` | Add an item to storage.           | Promise&lt;any>     |
 | has   | key `(string)`                  | Item checker in storage.       | Promise&lt;boolean> |
 | clear | key `(string)`                  | Remove an item from storage    | Promise&lt;any>     |
 
